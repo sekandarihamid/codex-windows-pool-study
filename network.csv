@@ -1,0 +1,10 @@
+event,window,lines,enotfound,reconnect
+1,before,19,0,0
+1,disconnect,608,276,184
+1,reconnect,167,4,8
+2,before,15,0,1
+2,disconnect,559,297,193
+2,reconnect,233,4,9
+3,before,21,0,1
+3,disconnect,697,303,208
+3,reconnect,391,4,9
